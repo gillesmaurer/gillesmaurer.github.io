@@ -9,8 +9,8 @@
 <link>https://gillesmaurer.github.io/news.html</link>
 <atom:link href="https://gillesmaurer.github.io/news.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.10.19</generator>
-<lastBuildDate>Tue, 24 Nov 2026 23:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Wed, 25 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>HAIR team receives the François Sommer – Académie des sciences Grand Prix</title>
   <link>https://gillesmaurer.github.io/posts/2026-11-25-hair-prize/</link>
@@ -34,8 +34,8 @@
  ]]></description>
   <category>News</category>
   <guid>https://gillesmaurer.github.io/posts/2026-11-25-hair-prize/</guid>
-  <pubDate>Tue, 24 Nov 2026 23:00:00 GMT</pubDate>
-  <media:content url="https://gillesmaurer.github.io/posts/2026-11-25-hair-prize/prize.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2026-11-25-hair-prize/prize.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
   <title>New paper in Human Ecology: elephant handling and perceptions of wild elephants</title>
@@ -63,8 +63,8 @@
   <category>News</category>
   <category>Perception of conflicting species</category>
   <guid>https://gillesmaurer.github.io/posts/2026-11-15-human-ecology-paper/</guid>
-  <pubDate>Sat, 14 Nov 2026 23:00:00 GMT</pubDate>
-  <media:content url="https://gillesmaurer.github.io/posts/2026-11-15-human-ecology-paper/mahout.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2026-11-15-human-ecology-paper/mahout.jpg" medium="image" type="image/jpeg" height="217" width="144"/>
 </item>
 <item>
   <title>About 173 wild elephants on the Nakai Plateau: results shared with Lao partners</title>
@@ -92,8 +92,8 @@
   <category>Elephant genetics</category>
   <category>Improving estimates of elusive species</category>
   <guid>https://gillesmaurer.github.io/posts/2026-11-01-nakai-elephant-report/</guid>
-  <pubDate>Sat, 31 Oct 2026 23:00:00 GMT</pubDate>
-  <media:content url="https://gillesmaurer.github.io/posts/2026-11-01-nakai-elephant-report/cover.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2026-11-01-nakai-elephant-report/cover.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
 </item>
 <item>
   <title>Elephant Ambulance: more than 150 elephants examined in 2025</title>
@@ -121,8 +121,8 @@
   <category>News</category>
   <category>Elephant Ambulance</category>
   <guid>https://gillesmaurer.github.io/posts/2025-12-31-ambulance-2025/</guid>
-  <pubDate>Tue, 30 Dec 2025 23:00:00 GMT</pubDate>
-  <media:content url="https://gillesmaurer.github.io/posts/2025-12-31-ambulance-2025/ambulance.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Wed, 31 Dec 2025 00:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2025-12-31-ambulance-2025/ambulance.jpg" medium="image" type="image/jpeg" height="192" width="144"/>
 </item>
 <item>
   <title>Himalayan tahr habitat use presented in Kashmir</title>
@@ -146,8 +146,8 @@
   <category>News</category>
   <category>Himalayan tahr</category>
   <guid>https://gillesmaurer.github.io/posts/2025-09-01-tahr-conference/</guid>
-  <pubDate>Sun, 31 Aug 2025 22:00:00 GMT</pubDate>
-  <media:content url="https://gillesmaurer.github.io/posts/2025-09-01-tahr-conference/tahr.jpg" medium="image" type="image/jpeg"/>
+  <pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2025-09-01-tahr-conference/tahr.jpg" medium="image" type="image/jpeg" height="98" width="144"/>
 </item>
 </channel>
 </rss>
