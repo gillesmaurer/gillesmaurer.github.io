@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Gilles Maurer</title>
+<link>https://gillesmaurer.github.io/news.html</link>
+<atom:link href="https://gillesmaurer.github.io/news.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Tue, 24 Nov 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>HAIR team receives the François Sommer – Académie des sciences Grand Prix</title>
+  <link>https://gillesmaurer.github.io/posts/2026-11-25-hair-prize/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gillesmaurer.github.io/posts/2026-11-25-hair-prize/prize.jpg" class="img-fluid figure-img" alt="Prize winners holding their medals at the Académie des sciences"></p>
+<figcaption>Award ceremony at the Académie des sciences, Paris, November 2026. Photo: Mathieu Baumer.</figcaption>
+</figure>
+</div>
+<p>The HAIR team (Human–Animal Interactions) of the CEFE received the Grand Prix scientifique François Sommer – Académie des sciences.</p>
+<p>Created in 2020 in Montpellier, HAIR studies the relationships between people and wildlife. It combines ecology, modelling and social sciences.</p>
+
+
+
+
+ ]]></description>
+  <category>News</category>
+  <guid>https://gillesmaurer.github.io/posts/2026-11-25-hair-prize/</guid>
+  <pubDate>Tue, 24 Nov 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2026-11-25-hair-prize/prize.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>New paper in Human Ecology: elephant handling and perceptions of wild elephants</title>
+  <link>https://gillesmaurer.github.io/posts/2026-11-15-human-ecology-paper/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gillesmaurer.github.io/posts/2026-11-15-human-ecology-paper/mahout.jpg" class="img-fluid figure-img" style="width:45.0%" alt="A mahout in a red hat squatting beside his elephant"></p>
+<figcaption>A mahout with his elephant.</figcaption>
+</figure>
+</div>
+<p>Our paper <em>How Changes in Elephant-Handling Practices Shape Human Perceptions of Their Wild Conspecifics</em> is now published in <em>Human Ecology</em>.</p>
+<p>In Laos, the way captive elephants are handled has changed over the last decades. We show how these changes also shape the way mahouts and villagers see wild elephants. These perceptions matter for tolerance towards wild elephants, and for coexistence.</p>
+<p><a href="https://www.researchgate.net/publication/416595735_How_Changes_in_Elephant-Handling_Practices_Shape_Human_Perceptions_of_Their_Wild_Conspecifics" class="btn btn-outline-primary">Read the paper</a></p>
+<p>More on the project: <a href="../../projects/perception-conflicting-species/index.html">Perception of conflicting species</a></p>
+
+
+
+
+ ]]></description>
+  <category>News</category>
+  <category>Perception of conflicting species</category>
+  <guid>https://gillesmaurer.github.io/posts/2026-11-15-human-ecology-paper/</guid>
+  <pubDate>Sat, 14 Nov 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2026-11-15-human-ecology-paper/mahout.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>About 173 wild elephants on the Nakai Plateau: results shared with Lao partners</title>
+  <link>https://gillesmaurer.github.io/posts/2026-11-01-nakai-elephant-report/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><img src="https://gillesmaurer.github.io/posts/2026-11-01-nakai-elephant-report/cover.jpg" class="img-fluid" alt="Cover of the report: The wild elephants of the Nakai Plateau"></p>
+<p>In November 2026, the results of our genetic population study were shared with the Lao Government and the managers of Nakai–Nam Theun National Park.</p>
+<p>Between November 2022 and May 2023, the Anoulak team collected 652 fresh dung samples in eight zones, visited every month for seven months. New DNA markers identified 106 different elephants: 73 females and 33 males. From how often they were found again, we estimate that <strong>about 173 elephants (142–238)</strong> live on the Nakai Plateau. This is the largest wild elephant population in Lao PDR.</p>
+<p>This figure cannot be compared with the 2006 estimate, because the methods differ. It is a new baseline for future surveys using the same markers and protocol.</p>
+<p>The study was led by Association Anoulak, with the National Park Authority, the IRD Lao Program, the Faculty of Pharmacy (University of Health Sciences, Vientiane), RZSS WildGenes and Beauval Nature / CEFE-CNRS.</p>
+<p><a href="nakai-elephant-study-2026.pdf" class="btn btn-outline-primary">Download the partner briefing (PDF, 20 slides)</a></p>
+
+
+
+
+ ]]></description>
+  <category>News</category>
+  <category>Outreach</category>
+  <category>Report</category>
+  <category>Nakay National Park</category>
+  <category>Elephant genetics</category>
+  <category>Improving estimates of elusive species</category>
+  <guid>https://gillesmaurer.github.io/posts/2026-11-01-nakai-elephant-report/</guid>
+  <pubDate>Sat, 31 Oct 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2026-11-01-nakai-elephant-report/cover.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Elephant Ambulance: more than 150 elephants examined in 2025</title>
+  <link>https://gillesmaurer.github.io/posts/2025-12-31-ambulance-2025/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gillesmaurer.github.io/posts/2025-12-31-ambulance-2025/ambulance.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:40.0%" alt="The Elephant Ambulance team examining a domestic elephant"></p>
+</figure>
+</div>
+<p>In 2025, more than 150 domestic elephants received veterinary follow-up in Laos and Cambodia. This is 72% more than the year before, and represents more than 90 days of field missions. The mobile unit, a fitted 4×4, brings routine check-ups and care directly to the camps and villages.</p>
+<p>Emergency calls rose sharply: the team carried out 19 emergency missions during the year. This shows both the needs and the trust that owners and mahouts now place in the programme. It also took time away from preventive work, and a new triage process is being set up to restore the balance.</p>
+<p>The smartphone app for the medical follow-up of domestic elephants is now operational in Laos, and was introduced in Cambodia. Each elephant now has its own health record, followed from one visit to the next.</p>
+<p><strong>Coming in 2026:</strong> the partnership with World Animal Protection is renewed for the medium term, and a national study will look at the health of domestic elephants and the social factors that shape it.</p>
+<p>→ <a href="../../projects/elephant-ambulance/index.html">Elephant Ambulance project</a> · <a href="../../projects/elephant-app/index.html">Elephant App</a></p>
+
+
+
+
+ ]]></description>
+  <category>News</category>
+  <category>Elephant Ambulance</category>
+  <guid>https://gillesmaurer.github.io/posts/2025-12-31-ambulance-2025/</guid>
+  <pubDate>Tue, 30 Dec 2025 23:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2025-12-31-ambulance-2025/ambulance.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Himalayan tahr habitat use presented in Kashmir</title>
+  <link>https://gillesmaurer.github.io/posts/2025-09-01-tahr-conference/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://gillesmaurer.github.io/posts/2025-09-01-tahr-conference/tahr.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:40.0%" alt="A Himalayan tahr"></p>
+</figure>
+</div>
+<p>PhD student Jayant Gupta presented our work on the habitat use of the Himalayan tahr in Govind Pashu Vihar. The talk was given at the 2nd International Conference on Mountain Ungulates, Kashmir, India, in September 2025.</p>
+
+
+
+
+ ]]></description>
+  <category>News</category>
+  <category>Himalayan tahr</category>
+  <guid>https://gillesmaurer.github.io/posts/2025-09-01-tahr-conference/</guid>
+  <pubDate>Sun, 31 Aug 2025 22:00:00 GMT</pubDate>
+  <media:content url="https://gillesmaurer.github.io/posts/2025-09-01-tahr-conference/tahr.jpg" medium="image" type="image/jpeg"/>
+</item>
+</channel>
+</rss>
