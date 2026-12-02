@@ -1,0 +1,23 @@
+---
+title: "About 173 wild elephants on the Nakai Plateau: results shared with Lao partners"
+date: 2026-11-01
+categories: [News, Outreach, Report, Nakay National Park, Elephant genetics, Improving estimates of elusive species]
+image: cover.jpg
+description: "A DNA study from dung samples sets the first reliable baseline for the largest wild elephant population of Lao PDR."
+---
+
+![](cover.jpg){fig-alt="Cover of the report: The wild elephants of the Nakai Plateau"}
+
+In November 2026, the results of our genetic population study were shared with the Lao Government and the managers of Nakai–Nam Theun National Park.
+
+Between November 2022 and May 2023, the Anoulak team collected 652 fresh dung samples in eight zones, visited every month for seven months.
+New DNA markers identified 106 different elephants: 73 females and 33 males.
+From how often they were found again, we estimate that **about 173 elephants (142–238)** live on the Nakai Plateau.
+This is the largest wild elephant population in Lao PDR.
+
+This figure cannot be compared with the 2006 estimate, because the methods differ.
+It is a new baseline for future surveys using the same markers and protocol.
+
+The study was led by Association Anoulak, with the National Park Authority, the IRD Lao Program, the Faculty of Pharmacy (University of Health Sciences, Vientiane), RZSS WildGenes and Beauval Nature / CEFE-CNRS.
+
+[Download the partner briefing (PDF, 20 slides)](nakai-elephant-study-2026.pdf){.btn .btn-outline-primary}

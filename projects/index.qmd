@@ -1,0 +1,14 @@
+---
+title: "Projects"
+body-classes: projects-page
+sidebar: false
+listing:
+  contents: "*/index.qmd"
+  sort: "order"
+  type: grid
+  grid-columns: 3
+  fields: [image, title, description]
+  image-placeholder: ../images/placeholder.jpg
+  categories: true
+  feed: false
+---

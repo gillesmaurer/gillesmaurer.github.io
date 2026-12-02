@@ -1,0 +1,287 @@
+/*-- scss:defaults --*/
+$primary: #357f7a;
+$navbar-bg: #357f7a;
+$link-color: #2e7470;
+
+/*-- scss:rules --*/
+.listing-categories .listing-category {
+  font-size: 0.75rem;
+}
+
+/* Home banner photo */
+img.hero {
+  width: 100%;
+  height: clamp(220px, 38vw, 420px);
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Round project photos in the Projects grid */
+.projects-page .quarto-grid-item img.thumbnail-image {
+  width: 70% !important;
+  aspect-ratio: 1;
+  height: auto !important;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 1rem auto 0;
+}
+.projects-page .quarto-grid-item {
+  text-align: center;
+  border: none;
+}
+
+/* Small footer links */
+.nav-footer {
+  font-size: 0.85rem;
+}
+
+.figure-caption {
+  font-size: 0.8rem;
+  font-style: italic;
+  text-align: right;
+}
+
+/* Menu always visible as a row of links, wrapping on small screens */
+.navbar .navbar-nav {
+  flex-direction: row;
+  flex-wrap: wrap;
+  column-gap: 0.2rem;
+}
+.navbar .nav-link {
+  padding: 0.3rem 0.5rem;
+}
+@media (max-width: 700px) {
+  .navbar .nav-link { font-size: 0.9rem; padding: 0.2rem 0.35rem; }
+}
+
+/* Research summary boxes on the home page */
+.axis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+  margin: 1rem 0 2rem;
+}
+.axis-card {
+  background: #eaf4f3;
+  border-top: 4px solid #57a6a1;
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+}
+.axis-card h3 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+.axis-card h3 a {
+  text-decoration: none;
+}
+
+/* Project medallions on the Research page */
+.research-page .quarto-grid-item {
+  border: none;
+  background: transparent;
+  text-align: center;
+}
+.research-page .quarto-grid-item img.thumbnail-image {
+  width: 96px !important;
+  height: 96px !important;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0.5rem auto 0;
+  border: 3px solid #eaf4f3;
+}
+.research-page .quarto-grid-item .card-title {
+  font-size: 0.85rem;
+  line-height: 1.25;
+}
+.research-page .quarto-grid-item .card-body {
+  padding: 0.4rem 0.2rem;
+}
+.research-page .list.grid {
+  row-gap: 0.5rem;
+}
+
+/* Partner logos row on project pages */
+.partner-logos p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2rem;
+  margin: 1rem 0 2rem;
+}
+.partner-logos img {
+  height: 48px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+}
+
+/* More space between bullet points in page content */
+main.content ul > li,
+main.content ol > li {
+  margin-bottom: 0.9rem;
+}
+
+/* Projects menu on the right on wide screens */
+@media (min-width: 992px) {
+  body.nav-sidebar.docked .page-columns {
+    grid-template-columns: [screen-start] 1.5em [screen-start-inset page-start page-start-inset body-start-outset body-start body-content-start] minmax(500px, calc(1000px - 3em)) [body-content-end] 1.5em [body-end body-end-outset page-end-inset page-end] minmax(220px, 300px) [screen-end-inset] 1.5em [screen-end] !important;
+    justify-content: center;
+  }
+  body.nav-sidebar.docked #quarto-sidebar {
+    grid-column: page-end / screen-end-inset !important;
+    grid-row: 1 / span 20;
+    border-left: 1px solid #e3ecea;
+    border-right: none !important;
+  }
+}
+
+.quarto-figure-center .figure-caption,
+.quarto-figure-center figcaption {
+  text-align: center;
+}
+
+/* Key figures */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.stat {
+  background: #eaf4f3;
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
+}
+.stat-num {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: $primary;
+  line-height: 1.1;
+}
+.stat-label {
+  display: block;
+  font-size: 0.9rem;
+}
+
+/* Round portrait */
+img.portrait {
+  float: right;
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 0 1rem 1.5rem;
+  shape-outside: circle();
+}
+@media (max-width: 600px) {
+  img.portrait { float: none; display: block; margin: 0 auto 1rem; }
+}
+
+/* Home header: banner on top, then small portrait + name */
+.home-header {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin: 1.5rem 0 1.5rem;
+}
+.home-header p { margin: 0; }
+img.home-portrait {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #eaf4f3;
+}
+.home-title {
+  display: block;
+  font-size: 2.3rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #2e7470;
+}
+.home-subtitle {
+  display: block;
+  font-size: 1.15rem;
+  color: #6c757d;
+  margin-top: 0.3rem;
+}
+img.home-portrait { flex-shrink: 0; }
+@media (max-width: 600px) {
+  img.home-portrait { width: 80px; height: 80px; }
+  .home-title { font-size: 1.7rem; }
+  .home-subtitle { font-size: 1rem; }
+}
+
+/* Research page: axes vs sub-axes */
+.research-page main.content h2 {
+  background: #357f7a;
+  color: #fff;
+  padding: 0.55rem 1rem;
+  border-radius: 6px;
+  border-bottom: none;
+  margin-top: 3rem;
+  font-size: 1.7rem;
+}
+.research-page main.content h2 a { color: #fff; }
+.research-page main.content h3 {
+  font-size: 1.2rem;
+  color: #2e7470;
+  border-left: 4px solid #57a6a1;
+  padding-left: 0.7rem;
+  margin-top: 2rem;
+}
+.research-page main.content h3.unlisted {
+  border-left: none;
+  padding-left: 0;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6c757d;
+}
+.research-page #TOC ul ul.collapse { display: block !important; }
+.research-page #TOC > ul > li > a { font-weight: 600; color: #2e7470; }
+.research-page #TOC ul ul a { font-size: 0.8rem; }
+
+/* Outreach list: round medallions */
+.outreach-page .quarto-post .thumbnail img,
+.outreach-page .quarto-post img.thumbnail-image {
+  width: 130px !important;
+  height: 130px !important;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #eaf4f3;
+}
+
+/* Previous / next news */
+.news-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid #dee2e6;
+}
+.news-nav a {
+  display: flex;
+  flex-direction: column;
+  max-width: 48%;
+  text-decoration: none;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #57a6a1;
+  border-radius: 6px;
+}
+.news-nav a:hover { background: #eaf4f3; }
+.news-nav .news-next { text-align: right; margin-left: auto; }
+.news-nav-label { font-weight: 600; color: #2e7470; font-size: 0.95rem; }
+.news-nav-title { font-size: 0.85rem; color: #495057; }
+
+/* All default listings (News, project pages): round medallions */
+.quarto-post .thumbnail img.thumbnail-image,
+.quarto-post .thumbnail img {
+  width: 130px !important;
+  height: 130px !important;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #eaf4f3;
+}

@@ -1,0 +1,67 @@
+---
+title: "Improving estimates of elusive species"
+description: "Better and cheaper methods to count wild elephants and other elusive animals."
+order: 3
+image: estimates.jpg
+categories: [Population dynamics & demography, Conservation genetics, Laos, India, Simulation]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Improving estimates of elusive species"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+**Better and cheaper ways to count animals that are rarely seen.**
+
+### Context
+
+Elusive species that live at low density in closed habitats cannot be counted directly or photographed reliably.
+These are precisely the species for which population estimates are most often missing.
+Conservation managers still need robust numbers, and trends over time, to act.
+We develop field protocols and statistical models that make these estimates more reliable and easier to repeat.
+
+![Jim Corbett National Park, India](hidden-elephant.jpg){width="25%" fig-align="center" fig-alt="An Asian elephant partly hidden behind trees and leaves"}
+
+### Questions & approach
+
+- **Sampling where animals are.**
+  Elephants concentrate around mineral licks and other hotspots.
+  Sampling there finds more individuals, but it breaks a key assumption of standard models.
+  We develop an occupancy-informed spatial capture–recapture model that accounts for this sampling bias.
+  It was designed with the DNA data from [Nakay](../nakay/index.qmd).
+- **How much effort is enough?**
+  Repeat sampling is what makes capture–recapture work.
+  In Nakay, two or three survey rounds were not enough, and we recommend at least six to seven monthly rounds.
+
+  ![Survey routes (lines, coloured by day) and dung samples (dots, coloured by collection round), Nakai Plateau, Laos.](tracks.jpg){width="50%" fig-align="center" fig-alt="Satellite map of the Nakai Plateau with coloured survey routes and sample points"}
+
+- **Animals that move in groups.**
+  Herd members are found together, so they are not independent.
+  Simulations measure how this aggregation biases density estimates, and how to correct it (MSc project, Garance Bocquet).
+  → [Elephant sociality](../elephant-sociality/index.qmd)
+- **Where do animals live?**
+  Occupancy models use camera traps, ranger patrols and field signs to map distribution and habitat use.
+  For the Himalayan tahr, they show how human activities shape habitat use (*Diversity*, 2026).
+  → [Himalayan tahr](../himalayan-tahr/index.qmd)
+- **Cheaper tools for the long term.**
+  DNA analyses are robust, but costly.
+  We test camera traps with AI identification of individuals, and drone surveys, as low-cost methods that local teams can run themselves.
+
+### Key documents
+
+- [Nakai partner briefing, 2026 (PDF)](../../posts/2026-11-01-nakai-elephant-report/nakai-elephant-study-2026.pdf)
+- Occupancy-informed spatial capture–recapture: *manuscript in preparation*.
+
+::: {.partner-logos}
+![](../../images/logos/anoulak.png){fig-alt="Anoulak"}
+![](../../images/logos/ird.png){fig-alt="IRD"}
+![](../../images/logos/rzss.png){fig-alt="RZSS"}
+:::
+
+## News and outreach
+
+::: {#listing}
+:::

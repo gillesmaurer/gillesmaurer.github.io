@@ -1,0 +1,107 @@
+---
+title: "Nakay National Park"
+description: "Wild elephants, conservation and coexistence in the largest elephant population of Laos."
+order: 1
+image: nakay.jpg
+categories: [Population dynamics & demography, Conservation genetics, Human–wildlife interactions, Laos]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Nakay National Park"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+![Nakai reservoir, Nakai-Nam Theun National Park, Laos](banner.jpg){.hero fig-alt="A wooden boat on the Nakai reservoir, surrounded by forest"}
+
+**A long-term programme to count, understand and protect the largest wild elephant population of Lao PDR.**
+
+### Context
+
+Nakai–Nam Theun National Park lies in Khammouane Province, in the Annamite mountains.
+It holds the largest wild elephant population of Lao PDR.
+In 2008, the Nam Theun 2 reservoir flooded about 450 km² of the Nakai Plateau.
+Elephants moved closer to villages, and conflicts with people increased.
+
+### Questions & approach
+
+- **How many elephants?**
+  Conservation organisations and park staff need robust data to protect elephants, but elusive species are hard to count.
+  The last estimate dates from 2006, before the dam.
+  Since then, studies could not estimate the size of the population.
+  We proposed a revised protocol and methods: dung sampling in hotspots of elephant presence (mineral licks and conflict areas), visited every month for seven months.
+  From November 2022 to May 2023, the Anoulak team collected 652 fresh dung samples in eight zones.
+  A new panel of 30 SNP markers identified 106 elephants and their sex.
+  Capture–recapture models estimate **about 173 elephants (142–238)**: the first baseline that future surveys can compare directly.
+  → [Elephant genetics](../elephant-genetics/index.qmd)
+
+![Survey routes (lines, coloured by day) and dung samples (dots, coloured by collection round), Nakai Plateau, Laos.](tracks.jpg){width="50%" fig-align="center" fig-alt="Satellite map of the Nakai reservoir with coloured survey tracks and dots"}
+
+- **Where do they live?**
+  We link DNA results to where dung was found, and use occupancy models, to map how elephants use the plateau.
+  A new statistical model combines occupancy and spatial capture–recapture.
+  → [Improving estimates of elusive species](../elusive-species-estimates/index.qmd)
+- **How do herds form?**
+  Camera traps at mineral licks record herd composition over several years.
+  Drones and AI identification models can refine long-term monitoring.
+  → [Elephant sociality](../elephant-sociality/index.qmd)
+- **How do people live with elephants?**
+  Villagers' reports and records of human–elephant conflict guided where we sampled.
+  We also study how local communities perceive wild elephants.
+  →[Perception of conflicting species](../perception-conflicting-species/index.qmd)
+
+### Conservation
+
+The study was led by Association Anoulak, under an agreement signed in 2019 with the National Park Authority.
+Results were shared with the Lao Government and park managers in November 2026.
+They feed into the Elephant Conservation Program for Nakai District (2026–2028), which aims for a stable elephant population and less human–elephant conflict by 2030.
+
+### A new monitoring plan from 2027
+
+DNA-based counts are robust, but costly.
+They depend on foreign laboratories and external funding.
+From 2027, we plan a monitoring system that Lao institutions can run on their own.
+
+- **AI-assisted camera traps.**
+  A six-month pilot will deploy camera traps on elephant trails, mineral licks and high-use habitats.
+  The videos will train an AI algorithm to recognise individual elephants.
+  Identified individuals will feed capture–recapture and spatial capture–recapture models of population size, density and trends.
+- **Drone surveys.**
+  Park staff will test drone transects as a complementary way to count elephants and monitor habitat.
+- **Training and ownership.**
+  Field workshops and university seminars will train park rangers, and teachers and students from the National University of Laos.
+  A user-friendly web application will let them analyse monitoring data themselves.
+- **Conflict monitoring.**
+  Rangers and students will monitor mineral licks and elephant movements, and map human disturbance and conflict events.
+  This will help predict conflict hotspots and target mitigation.
+
+The plan is endorsed by the National Park, in collaboration with the National University of Laos.
+It contributes to the National Elephant Management Action Plan of Lao PDR (2021–2031).
+
+### People & partners
+
+- **Association Anoulak**: study design, fundraising, fieldwork, DNA extraction and coordination.
+- **Nakai–Nam Theun National Park Authority**: government partner, field coordination.
+- **IRD Lao Program** (Dr Sabrina Locatelli) and the **Faculty of Pharmacy, University of Health Sciences, Vientiane**: DNA extraction and training.
+- **RZSS WildGenes** (Alex Ball): genotyping.
+- **National University of Laos**: scientific focal point of the park; partner of the 2027 monitoring plan.
+- **ISYEB, MNHN** (Raphaël Cornette) and **CEFE** (Sarah Cubaynes): AI recognition and population models.
+
+### Key documents
+
+- [The wild elephants of the Nakai Plateau. Partner briefing, October 2026 (PDF)](../../posts/2026-11-01-nakai-elephant-report/nakai-elephant-study-2026.pdf)
+- [Video: monitoring the wild elephants of Nakai (YouTube)](https://youtu.be/8IiKPtR41Ow)
+- Ball A., Coudrat C., Leuangthi K., Nanthavong C., Butowska M., Heap E., Locatelli S. & Maurer G. Asian elephant population estimate in Nakai, Lao PDR, using non-invasive faecal identification from a new 30-SNP panel. *In preparation.*
+
+::: {.partner-logos}
+![](../../images/logos/anoulak.png){fig-alt="Anoulak"}
+![](../../images/logos/ird.png){fig-alt="IRD"}
+![](../../images/logos/rzss.png){fig-alt="RZSS"}
+:::
+
+## News and outreach
+
+::: {#listing}
+:::

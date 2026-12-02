@@ -1,0 +1,17 @@
+---
+title: "Contact"
+---
+
+![](images/portrait.jpg){.portrait fig-alt="Portrait of Gilles Maurer"}
+
+**Gilles Maurer, PhD**\
+Researcher
+
+[Beauval Nature](https://www.beauvalnature.org/), Saint-Aignan, France\
+[HAIR Team](https://www.cefe.cnrs.fr/en/research-dpt/biodiversity-and-conservation/biostatistics-and-population-biology), [Centre d'Écologie Fonctionnelle et Évolutive (CEFE)](https://www.cefe.cnrs.fr), CNRS, Montpellier, France
+
+Email: gilles.maurer [at] cefe.cnrs.fr
+
+- ORCID: [0000-0003-1057-5994](https://orcid.org/0000-0003-1057-5994)
+- ResearchGate: [Gilles-Maurer](https://www.researchgate.net/profile/Gilles-Maurer)
+- GitHub: [gillesmaurer](https://github.com/gillesmaurer)

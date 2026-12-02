@@ -1,0 +1,66 @@
+---
+title: "Evolutionary demographics"
+description: "Vital rates and evolutionary demography of semi-captive elephants in Myanmar and Laos."
+order: 5
+image: captive.jpg
+categories: [Population dynamics & demography, Myanmar, Laos]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Evolutionary demographics"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+**Which environmental, human and individual factors shape survival and reproduction over a lifetime?**
+
+### Context
+
+Estimating the effects of human practices and environmental change on long-lived species is challenging.
+To do so, I mainly work on semi-captive Asian elephants.
+They share habitat and mate with their wild conspecifics, and they have been monitored over the long term.
+In Myanmar, with the [University of Turku](https://elephant-project.science/), we study variation in life-history traits across seven decades.
+In Laos, we combine demographic records with interviews of elephant owners.
+
+### Questions & approach
+
+- **Stress and transgenerational effects.**
+  Can the stress of capture from the wild affect not only the captured elephants, but also their descendants?
+  We compare the survival and reproduction of wild-caught females, their daughters and their granddaughters.
+  We also show that the decade of birth has a strong effect, which can mask generational effects (MSc project, Florian Medetognon Benissan).
+  → Manuscript *under revision*
+- **Early-life and environmental conditions.**
+  Conditions experienced early in life can shape reproduction many years later.
+  We study how early-life and environmental conditions drive reproduction rates, inter-birth intervals, and the trade-off between maternal fitness and calf survival (MSc project, Pierre Laporte).
+- **Workload and economics.**
+  Semi-captive elephants work, for logging or tourism, and their owners depend on this income.
+  In Myanmar, we examine how workload affects fertility and lifetime reproductive success (manuscript *under revision*, see above).
+  In Laos, an ecological-economic model showed that the intensification of work and the export of elephants reduce fecundity, and threaten the captive population.
+  Compensating owners during breeding, a form of "maternity leave", would remove the trade-off between breeding and working.
+
+  ![An elephant dragging a log, Laos.](working-elephant.jpg){width="35%" fig-alt="A mahout riding an elephant that drags a log on a forest track"}
+
+  → [Maurer et al. 2017, *Scientific Reports*](https://doi.org/10.1038/s41598-017-13907-x) · [Suter et al. 2014, *Endangered Species Research*](https://doi.org/10.3354/esr00578)
+- **Methods.**
+  How we measure longevity matters for comparing species and populations.
+
+  ![](book-cover.jpg){width="18%" fig-alt="Cover of the book The Biodemography of Ageing and Longevity"}
+
+  → [*The Biodemography of Ageing and Longevity*, 2024](https://doi.org/10.1017/9781009007245.004)
+
+### People & partners
+
+- **Virpi Lummaa** and the [Elephant Project](https://elephant-project.science/), University of Turku, Finland.
+- **Sarah Cubaynes**, CEFE, Montpellier.
+- **Myanma Timber Enterprise (MTE)**, Myanmar.
+
+::: {.partner-logos}
+![](../../images/logos/turku.png){fig-alt="University of Turku"}
+:::
+
+## News and outreach
+
+::: {#listing}
+:::

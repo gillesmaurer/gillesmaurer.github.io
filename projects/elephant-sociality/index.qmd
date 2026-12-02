@@ -1,0 +1,81 @@
+---
+title: "Elephant sociality"
+description: "The dynamics of sociality in forest-dwelling elephants: elusive Asian and African forest elephants compared."
+order: 4
+image: sociality.jpg
+categories: [Population dynamics & demography, Human–wildlife interactions, Laos, Cambodia, Congo, Simulation]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Elephant sociality"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+**How does social life shape the demography of elephants living in dense forest, and their encounters with people?**
+
+### Context
+
+Sociality shapes survival, reproduction and dispersal in social species.
+Group living can buffer populations against hard times.
+But the loss of key individuals, such as an experienced matriarch, can have large effects on a population.
+
+Asian elephants live in matriarchal family groups, linked into larger networks.
+Yet they are elusive and live mainly in dense tropical forest, so their social life is poorly known.
+Most studies come from Sri Lanka.
+African forest elephants face similar constraints, and are also much less studied than savannah elephants.
+
+![A herd recorded by a camera trap.](herd.jpg){width="45%" fig-align="center" fig-alt="A herd of Asian elephants with calves on a forest track, camera-trap image"}
+
+Comparing these two forest-dwelling species is a unique opportunity.
+It can reveal convergent or divergent adaptations to forest life, and help monitor and conserve elusive, social megafauna.
+
+### Objectives
+
+- Describe the social organisation of forest elephant populations: herd size, structure, and relationships within and between herds.
+- Compare group size, composition and cohesion across seasons, in Asia and Africa.
+- Characterise seasonal changes in cooperative and antagonistic interactions.
+- Examine how social organisation affects population density and spatial distribution.
+- Estimate the effect of social structure on survival, reproductive success and dispersal.
+
+### Approach
+
+- **AI-based individual recognition.**
+  Camera traps record herds at gathering sites such as salt licks and forest clearings.
+  The videos train a deep-learning algorithm to recognise individuals from body shape, ears, tusks and skin marks.
+  The tool will also be applied to archives from past and ongoing monitoring, through a user-friendly interface.
+- **Dynamic social networks.**
+  Proximity, cooperative and antagonistic interactions are used to rebuild social networks, accounting for individuals that are absent or not visible.
+- **Social groups in population models.**
+  We extend capture–recapture and spatial capture–recapture models to include social groups, to reduce the bias caused by aggregation.
+  DNA from dung can be added in integrated population models.
+- **Simulations.**
+  Simulated data measure the bias that sociality causes in density estimates, and the effect of social networks on demography.
+  An individual-based model of fission–fusion dynamics will predict areas and periods at risk of human–elephant conflict (MSc internship, 2027).
+
+The study sites are [Nakay National Park](../nakay/index.qmd) in Laos, a site in Cambodia with WCS Cambodia, and a site in the Republic of Congo with HELP Congo.
+
+### Conservation outputs
+
+- More accurate population estimates, with less bias from aggregation.
+- An AI application to identify individual elephants from camera-trap images, for low-cost, long-term monitoring.
+  It could also alert rangers when known conflict-prone elephants approach villages.
+- A better understanding of which elephants (by age, sex and group type) are most likely to raid crops, and when.
+- Evidence-based recommendations for managers, for example to adjust patrols and deterrents to seasonal group movements.
+
+### People & partners
+
+- **Raphaël Cornette**, Institut de Systématique, Évolution, Biodiversité (ISYEB, MNHN), Paris: AI recognition.
+- **Sarah Cubaynes**, CEFE, Montpellier: demographic and social network models.
+- **Field partners**: Association Anoulak and Nakai–Nam Theun National Park (Laos), WCS Cambodia, HELP Congo.
+
+::: {.partner-logos}
+![](../../images/logos/anoulak.png){fig-alt="Anoulak"}
+:::
+
+## News and outreach
+
+::: {#listing}
+:::

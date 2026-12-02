@@ -1,0 +1,14 @@
+---
+title: "HAIR team receives the François Sommer – Académie des sciences Grand Prix"
+date: 2026-11-25
+categories: [News]
+image: prize.jpg
+description: "Our team at CEFE is awarded the Grand Prix scientifique François Sommer – Académie des sciences."
+---
+
+![Award ceremony at the Académie des sciences, Paris, November 2026. Photo: Mathieu Baumer.](prize.jpg){fig-alt="Prize winners holding their medals at the Académie des sciences"}
+
+The HAIR team (Human–Animal Interactions) of the CEFE received the Grand Prix scientifique François Sommer – Académie des sciences.
+
+Created in 2020 in Montpellier, HAIR studies the relationships between people and wildlife.
+It combines ecology, modelling and social sciences.

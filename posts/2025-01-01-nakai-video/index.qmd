@@ -1,0 +1,15 @@
+---
+title: "Video: monitoring the wild elephants of Nakai"
+date: 2025-01-01
+categories: [Outreach, Video, Nakay National Park, Elephant genetics, Improving estimates of elusive species]
+description: "Field work to count and monitor wild elephants in Nakai–Nam Theun National Park, Laos."
+image: dung.jpg
+---
+
+![](dung.jpg){fig-alt="Collecting an elephant dung sample for DNA analysis, Nakai, Laos" width="45%" fig-align="center"}
+
+[▶ Watch the video on YouTube](https://youtu.be/8IiKPtR41Ow){.btn .btn-primary}
+
+{{< video https://youtu.be/8IiKPtR41Ow >}}
+
+See also the project page: [Nakay National Park](../../projects/nakay/index.qmd).

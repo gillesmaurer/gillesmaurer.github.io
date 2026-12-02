@@ -1,0 +1,23 @@
+---
+title: "Teaching"
+---
+
+## Courses
+
+| Course | Students | Institution |
+|---|---|---|
+| Survival analysis in R | MSc 2, Biology–Health (BioP) | EPHE |
+| GLM and mixed models | MSc 2, Biology–Health (BioP) | EPHE |
+| Introduction to modelling | MSc 2, Biology–Ecology | EPHE |
+| Population biology (research seminar) | MSc 1 | EPHE – University of Montpellier |
+| Conservation biology | MSc 2 | University of Montpellier |
+| Ethnoecology and biocultural interactions | MSc | University of Montpellier |
+| Statistical approaches to estimate wildlife population size | Ecology students | Amity University, India |
+
+## Student supervision
+
+[Master and PhD students supervised.]
+
+## Teaching material
+
+[Links to course material on GitHub, when available.]

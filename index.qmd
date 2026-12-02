@@ -1,0 +1,77 @@
+---
+pagetitle: "Gilles Maurer"
+listing:
+  id: latest-news
+  contents: posts
+  include:
+    categories: "News"
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  fields: [image, date, title]
+  feed: false
+---
+
+![Asian elephants, Jim Corbett National Park, India](images/home-banner.jpg){.hero fig-alt="A herd of Asian elephants grazing by a lake in Jim Corbett National Park, India"}
+
+::: {.home-header}
+![](images/portrait.jpg){.home-portrait fig-alt="Portrait of Gilles Maurer"}
+
+::: {.home-name}
+[Gilles Maurer]{.home-title}
+
+[Researcher · Beauval Nature]{.home-subtitle}
+:::
+:::
+
+I am a researcher at [Beauval Nature](https://www.beauvalnature.org/) and a member of the [HAIR team (Human–Animal Interactions)](https://www.cefe.cnrs.fr/en/research-dpt/biodiversity-and-conservation/biostatistics-and-population-biology) at the [Centre for Functional and Evolutionary Ecology (CEFE)](https://www.cefe.cnrs.fr), CNRS, Montpellier, France.
+
+I study interactions between humans and animals.
+My approach is interdisciplinary, combining the social sciences, anthropology and population dynamics.
+I try to understand how human practices and changing social-ecological systems affect the dynamics of animal populations.
+I also study how living with animals, and local knowledge, shape the way people perceive species and their conservation.
+
+My main study species is the Asian elephant.
+It is an emblematic and endangered species, and a cultural heritage, both wild and domestic.
+I also work on the Himalayan tahr in India, and on small carnivores around Montpellier.
+
+My research builds on a long experience of the field and of the people who work in it.
+I lived in Laos for fifteen years, where I directed elephant conservation NGOs from 2001 to 2013, alongside local conservation actors.
+I then completed a PhD in ecology at the University of Montpellier (2018).
+
+## Latest news
+
+::: {#latest-news}
+:::
+
+[All news ›](news.qmd)
+
+## Research
+
+::: {.axis-grid}
+
+::: {.axis-card}
+### [Population dynamics & demography](research.qmd#demography)
+
+How do environmental conditions and human pressure shape the dynamics of wildlife populations?
+
+[Read more ›](research.qmd#demography)
+:::
+
+::: {.axis-card}
+### [Conservation genetics](research.qmd#genetics)
+
+Using DNA to identify individuals, count populations and trace their connections.
+
+[Read more ›](research.qmd#genetics)
+:::
+
+::: {.axis-card}
+### [Human–wildlife interactions](research.qmd#hwi)
+
+How people perceive wild species, and how living with them shapes these perceptions.
+
+[Read more ›](research.qmd#hwi)
+:::
+
+:::

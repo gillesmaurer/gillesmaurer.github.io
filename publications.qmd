@@ -1,0 +1,44 @@
+---
+title: "Publications"
+execute:
+  echo: false
+  warning: false
+---
+
+The list below is updated from my [ORCID record](https://orcid.org/0000-0003-1057-5994) each time the site is rendered.
+Full texts are available on [ResearchGate](https://www.researchgate.net/profile/Gilles-Maurer).
+
+```{r}
+#| results: asis
+library(httr2)
+
+orcid <- "0000-0003-1057-5994"
+
+works <- request(paste0("https://pub.orcid.org/v3.0/", orcid, "/works")) |>
+  req_headers(Accept = "application/json") |>
+  req_perform() |>
+  resp_body_json()
+
+pubs <- data.frame()
+for (g in works$group) {
+  w <- g$`work-summary`[[1]]
+  year <- if (is.null(w$`publication-date`$year$value)) "In press" else w$`publication-date`$year$value
+  journal <- if (is.null(w$`journal-title`$value)) "" else w$`journal-title`$value
+  doi <- ""
+  for (id in w$`external-ids`$`external-id`) {
+    if (id$`external-id-type` == "doi") doi <- id$`external-id-value`
+  }
+  pubs <- rbind(pubs, data.frame(year = year, title = w$title$title$value,
+                                 journal = journal, doi = doi))
+}
+pubs <- pubs[order(pubs$year, decreasing = TRUE), ]
+
+for (y in unique(pubs$year)) {
+  cat("\n## ", y, "\n\n", sep = "")
+  p <- pubs[pubs$year == y, ]
+  for (i in seq_len(nrow(p))) {
+    title <- if (p$doi[i] == "") p$title[i] else paste0("[", p$title[i], "](https://doi.org/", p$doi[i], ")")
+    cat("- **", title, "**. *", p$journal[i], "*.\n", sep = "")
+  }
+}
+```

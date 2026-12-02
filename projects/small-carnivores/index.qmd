@@ -1,0 +1,56 @@
+---
+title: "Small carnivores"
+description: "Humans and small carnivores around Montpellier: red fox, otter and polecat."
+order: 8
+image: small-carnivores.jpg
+categories: [Human–wildlife interactions, Population dynamics & demography, France]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Small carnivores"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+**NACHOS: iNterdisciplinary Approach to smAll Carnivores – Humans relatiOnShips.**
+
+NACHOS is a collaborative project of the [HAIR team (Human–Animal Interactions)](https://www.cefe.cnrs.fr/en/research-dpt/biodiversity-and-conservation/biostatistics-and-population-biology), CEFE, Montpellier.
+
+### Context
+
+Small carnivores are often overlooked in research compared to large carnivores.
+Yet they help keep ecosystems balanced, and they are good indicators of environmental change.
+NACHOS brings together ecology and the social sciences to study the two-way relationships between small carnivores and human activities.
+
+It focuses on three species: the red fox, the Eurasian otter and the European polecat.
+It looks at the socio-ecological effects of land use, urbanisation and conservation.
+
+![The fox, in an engraving for La Fontaine's *Fables* (Bernardin-Béchet, 1874), illustrated by J. Désandré and W.-H. Freeman. Public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La_Fontaine_-_Fables,_Bernardin-Bechet,_1874_p0121.png).](fox-fable.jpg){width="45%" fig-align="center" fig-alt="19th-century engraving of a fox looking up at grapes in a garden"}
+
+### Approach
+
+NACHOS covers the period from 1900 to today.
+It traces shifts in human–wildlife relationships, including key events such as anti-rabies campaigns and rural depopulation.
+Fieldwork takes place in urban, peri-urban and rural sites around Montpellier.
+Ecologists, social scientists and stakeholders, such as the French Biodiversity Agency (OFB) and local communities, share field sites and use participatory methods.
+
+Three work packages structure the project:
+
+- **WP1 – Interactions.** Human–small carnivore interactions: cultural perceptions, conflict and disease transmission.
+- **WP2 – Socio-ecological dynamics.** Reconstructing the demography, behaviour and distribution of the three species.
+- **WP3 – Integration.** Bringing results together, building management scenarios with stakeholders, and fostering interdisciplinary dialogue.
+
+### Expected outcomes
+
+NACHOS aims to support sustainable and fair conservation strategies.
+It will advance scientific knowledge and practical tools for managing human–wildlife interactions in the Anthropocene.
+It follows the Otter Connect project on the return of the otter to the city.
+
+**Funding:** French National Research Agency (ANR-25-CE03-5469-01, 2025–2029).
+
+## News and outreach
+
+::: {#listing}
+:::

@@ -1,0 +1,16 @@
+---
+title: "Outreach"
+subtitle: "Press, videos, books and reports for the general public"
+listing:
+  contents: posts
+  include:
+    categories: "Outreach"
+  sort: "date desc"
+  type: default
+  categories: true
+  fields: [image, date, title, description, categories]
+  date-format: "YYYY"
+  feed: false
+  image-placeholder: images/placeholder.jpg
+body-classes: outreach-page
+---

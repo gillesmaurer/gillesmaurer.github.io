@@ -1,0 +1,19 @@
+---
+title: "New paper in Human Ecology: elephant handling and perceptions of wild elephants"
+date: 2026-11-15
+categories: [News, Perception of conflicting species]
+image: mahout.jpg
+description: "How changes in elephant-handling practices shape the way people perceive wild elephants in Laos."
+---
+
+![A mahout with his elephant.](mahout.jpg){width="45%" fig-align="center" fig-alt="A mahout in a red hat squatting beside his elephant"}
+
+Our paper *How Changes in Elephant-Handling Practices Shape Human Perceptions of Their Wild Conspecifics* is now published in *Human Ecology*.
+
+In Laos, the way captive elephants are handled has changed over the last decades.
+We show how these changes also shape the way mahouts and villagers see wild elephants.
+These perceptions matter for tolerance towards wild elephants, and for coexistence.
+
+[Read the paper](https://www.researchgate.net/publication/416595735_How_Changes_in_Elephant-Handling_Practices_Shape_Human_Perceptions_of_Their_Wild_Conspecifics){.btn .btn-outline-primary}
+
+More on the project: [Perception of conflicting species](../../projects/perception-conflicting-species/index.qmd)

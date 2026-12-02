@@ -1,0 +1,12 @@
+---
+title: "Himalayan tahr habitat use presented in Kashmir"
+date: 2025-09-01
+categories: [News, Himalayan tahr]
+image: tahr.jpg
+description: "Talk by PhD student Jayant Gupta at the 2nd International Conference on Mountain Ungulates."
+---
+
+![](tahr.jpg){width="40%" fig-align="center" fig-alt="A Himalayan tahr"}
+
+PhD student Jayant Gupta presented our work on the habitat use of the Himalayan tahr in Govind Pashu Vihar.
+The talk was given at the 2nd International Conference on Mountain Ungulates, Kashmir, India, in September 2025.

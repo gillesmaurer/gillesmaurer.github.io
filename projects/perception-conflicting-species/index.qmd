@@ -1,0 +1,61 @@
+---
+title: "Perception of conflicting species"
+description: "How people see elephants: mahouts, villagers and the media."
+order: 6
+image: perception.jpg
+categories: [Human–wildlife interactions, Laos]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Perception of conflicting species"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+**How people perceive wild species, and how living with them shapes these perceptions.**
+
+### Context
+
+Conservation is about people.
+Elephants are emblematic animals, but they also damage crops and can kill people.
+How people see them shapes their tolerance, and the success of conservation programmes.
+This project brings together ethnology, the social sciences and ecology, to understand these perceptions and how they change.
+
+### Questions & approach
+
+- **A social-ecological system under pressure.**
+  In Laos, wild elephants, captive elephants and people form one social-ecological system.
+  An ethnological survey showed how this system has changed since the 1990s.
+  It was once based on common access to natural resources, and on social control over nature and spirits.
+  Captive and wild elephants then interacted closely.
+  Global forces, market economy and cultural change are now putting this system under pressure.
+  → [*People and Nature*, 2021](https://doi.org/10.1002/pan3.10247)
+- **Handling practices and perceptions of wild elephants.**
+  As captive elephants are handled differently, do mahouts also see wild elephants differently?
+  We show how changes in elephant-handling practices shape the way people perceive their wild conspecifics.
+  These perceptions matter for tolerance towards wild elephants, and for coexistence.
+  → [*Human Ecology*, 2026](https://www.researchgate.net/publication/416595735_How_Changes_in_Elephant-Handling_Practices_Shape_Human_Perceptions_of_Their_Wild_Conspecifics)
+
+  ![A mahout with his elephant.](mahout.jpg){width="35%" fig-align="center" fig-alt="A mahout in a red hat squatting beside his elephant"}
+
+- **Emblematic but conflicting species.**
+  The Asian elephant is loved and feared at the same time.
+  We analysed its portrayal in the international press.
+  Media coverage is polarised, between an endangered icon and a threat to people.
+  → [*Biological Conservation*, 2024](https://doi.org/10.1016/j.biocon.2023.110391)
+- **Taking perceptions into account in conservation.**
+  In [Nakay](../nakay/index.qmd), villagers' reports and conflict records guide field surveys.
+  Understanding local perceptions helps design awareness and conflict mitigation programmes that people support.
+
+### People & partners
+
+- **Nicolas Lescureux**, CEFE (CNRS), Montpellier: ethnology.
+- **Olivier Gimenez**, CEFE (CNRS), Montpellier.
+- **Marie Charpentier**, CEFE (CNRS), Montpellier.
+
+## News and outreach
+
+::: {#listing}
+:::

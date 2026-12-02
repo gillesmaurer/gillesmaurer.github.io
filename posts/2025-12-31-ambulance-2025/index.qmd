@@ -1,0 +1,24 @@
+---
+title: "Elephant Ambulance: more than 150 elephants examined in 2025"
+date: 2025-12-31
+categories: [News, Elephant Ambulance]
+image: ambulance.jpg
+description: "Activity grew by 72% in Laos and Cambodia, with 19 emergency missions."
+---
+
+![](ambulance.jpg){width="40%" fig-align="center" fig-alt="The Elephant Ambulance team examining a domestic elephant"}
+
+In 2025, more than 150 domestic elephants received veterinary follow-up in Laos and Cambodia.
+This is 72% more than the year before, and represents more than 90 days of field missions.
+The mobile unit, a fitted 4×4, brings routine check-ups and care directly to the camps and villages.
+
+Emergency calls rose sharply: the team carried out 19 emergency missions during the year.
+This shows both the needs and the trust that owners and mahouts now place in the programme.
+It also took time away from preventive work, and a new triage process is being set up to restore the balance.
+
+The smartphone app for the medical follow-up of domestic elephants is now operational in Laos, and was introduced in Cambodia.
+Each elephant now has its own health record, followed from one visit to the next.
+
+**Coming in 2026:** the partnership with World Animal Protection is renewed for the medium term, and a national study will look at the health of domestic elephants and the social factors that shape it.
+
+→ [Elephant Ambulance project](../../projects/elephant-ambulance/index.qmd) · [Elephant App](../../projects/elephant-app/index.qmd)

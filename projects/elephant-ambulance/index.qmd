@@ -1,0 +1,94 @@
+---
+title: "Elephant Ambulance"
+description: "Veterinary care, census and welfare of domestic elephants in Laos and Cambodia."
+order: 9
+image: ambulance.jpg
+categories: [Animal health, Human–wildlife interactions, Laos, Cambodia]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Elephant Ambulance"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+**Bringing veterinary care to domestic elephants in Laos and Cambodia.**
+
+### Context
+
+Laos and Cambodia still keep hundreds of domestic elephants, owned by families and companies.
+Many live in remote villages, far from any veterinarian.
+Their health matters for their welfare, and for the conservation of the species.
+
+The Elephant Ambulance is a mobile veterinary unit: an equipped four-wheel-drive vehicle and a veterinary team.
+It is run by Idsara Wild, created by Beauval Nature and Animal Doctors International, with the livestock departments of Laos and Cambodia.
+
+### Goals
+
+- Improve the health and welfare of domestic elephants, through routine visits and emergency care.
+- Support the census of the domestic elephant population and the fight against trafficking.
+  Each elephant is recorded in the [Elephant App](../elephant-app/index.qmd) with its health history.
+
+### Key figures (2025–26)
+
+::: {.stats}
+::: {.stat}
+[163]{.stat-num}
+[visits to captive elephants in Laos and Cambodia]{.stat-label}
+:::
+::: {.stat}
+[89]{.stat-num}
+[days on the road]{.stat-label}
+:::
+::: {.stat}
+[+1/3]{.stat-num}
+[more days of routine, preventive work (63 days)]{.stat-label}
+:::
+::: {.stat}
+[27%]{.stat-num}
+[of field time spent on emergencies, down from 36%]{.stat-label}
+:::
+:::
+
+In 2024–25, emergency calls had taken over the team's time, at the expense of preventive work.
+A new triage process has restored the balance.
+Calls are received in Lao by the coordinator, and the international veterinarian decides the response: advice by phone, a visit by the Lao team, or a visit with the international veterinarian.
+Life-threatening cases include severe eye injuries, deep wounds and bloating in calves.
+
+Part of the routine programme now reaches remote areas where no veterinarian had ever seen the elephants.
+Our in-house laboratory now runs blood, faecal and urine analyses.
+
+::: {layout-ncol=3}
+![The ambulance at a field camp.](field-camp.jpg){fig-alt="A four-wheel-drive vehicle and veterinary equipment at a forest camp"}
+
+![Reaching remote villages.](muddy-road.jpg){fig-alt="A vehicle on a muddy forest track"}
+
+![Caring for an elephant.](treatment.jpg){fig-alt="Veterinary team caring for an elephant lying on the ground, with a calf"}
+:::
+
+### Next steps (2026–27)
+
+The goal is not to do more of the same, but to go beyond veterinary care, towards welfare training, survey work and national capacity.
+
+- **Elephant App, version 2.** Two years of field use have shown what to improve, from data entry in the field to reporting for provincial officials.
+  → [Elephant App](../elephant-app/index.qmd)
+- **Welfare training** for mahouts, owners and camp staff, as a structured programme rather than informal advice.
+- **A national baseline survey** of the health and welfare of captive elephants continues during routine missions, combining health checks, laboratory analyses and questionnaires to mahouts.
+
+### People & partners
+
+- **Idsara Wild**, which runs the programme.
+- **Animal Doctors International**.
+- **Department of Livestock**, Laos and Cambodia.
+- **World Animal Protection**.
+
+::: {.partner-logos}
+![](../../images/logos/animal-doctors.png){fig-alt="Animal Doctors International"}
+:::
+
+## News and outreach
+
+::: {#listing}
+:::

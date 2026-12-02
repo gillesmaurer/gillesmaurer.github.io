@@ -1,0 +1,52 @@
+---
+title: "Elephant genetics"
+description: "SNP, microsatellites and mitochondrial DNA to study and conserve the Asian elephant."
+order: 2
+image: genetics.jpg
+categories: [Conservation genetics, Laos, Cambodia, Myanmar, India]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Elephant genetics"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+We develop genetic tools for the conservation of the Asian elephant.
+
+![Collecting a fresh dung sample for DNA analysis, Nakai, Laos.](dung-sampling.jpg){width="35%" fig-alt="Two people in gloves collecting a dung sample into a tube"}
+
+- **Captive and wild gene pools.**
+  In Laos and Myanmar, semi-captive elephants were captured from the wild until the 1990s, and they still mate with wild elephants.
+  We genotyped semi-captive elephants from both countries with microsatellite markers.
+  We describe their genetic diversity and structure, to assess whether the captive pool could serve as a genetic reservoir for the conservation of the species.
+  → [Maurer et al. 2024, *Conservation Genetics*](https://doi.org/10.1007/s10592-024-01617-7)
+- **SNP panels for wild elephants.**
+  Microsatellites are hard to compare between laboratories.
+  With RZSS WildGenes, we developed a new panel of 30 SNP markers that identifies individual elephants and their sex from dung.
+  It allowed the first reliable population estimate in [Nakay](../nakay/index.qmd), and can be reused in future surveys and other countries.
+  With Diergaarde Blijdorp – Rotterdam Zoo, the Wildlife Institute of India and Wageningen University, we also develop shared markers across the whole range of the species, to study population genetics and landscape connectivity.
+  → [Nakai partner briefing, 2026 (PDF)](../../posts/2026-11-01-nakai-elephant-report/nakai-elephant-study-2026.pdf) · Ball et al., *in preparation*
+- **Phylogeography.**
+  Mitochondrial DNA tells the maternal history of populations.
+  Using the same samples from Laos and Myanmar, we describe mitochondrial haplotypes and their distribution.
+  This complements earlier work on the deep lineages of the Asian elephant, in a region where one of these lineages is common.
+  → Article *in preparation*
+
+**Partners:** Wildlife Institute of India, RZSS, IRD, Wageningen University, Anoulak, Rotterdam Zoo.
+
+::: {.partner-logos}
+![](../../images/logos/rzss.png){fig-alt="RZSS"}
+![](../../images/logos/wii.png){fig-alt="Wildlife Institute of India"}
+![](../../images/logos/wageningen.png){fig-alt="Wageningen University"}
+![](../../images/logos/blijdorp.png){fig-alt="Diergaarde Blijdorp – Rotterdam Zoo"}
+![](../../images/logos/ird.png){fig-alt="IRD"}
+![](../../images/logos/anoulak.png){fig-alt="Anoulak"}
+:::
+
+## News and outreach
+
+::: {#listing}
+:::

@@ -1,0 +1,48 @@
+---
+title: "<Nom du projet>"
+description: "<Une ligne affichée sous le médaillon.>"
+order: <numéro de position, ex. 12>
+image: <medaillon.jpg>
+categories: [<Axe(s) de recherche>, <Lieu(x)>]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "<Nom du projet, identique au title>"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+**<La question centrale du projet, en une phrase.>**
+
+### Context
+
+<Trois ou quatre phrases : l'enjeu, le terrain, pourquoi ce projet.>
+
+![<Légende.>](<photo.jpg>){width="35%" fig-align="center" fig-alt="<Description>"}
+
+### Questions & approach
+
+- **<Question 1 ?>**
+  <Deux ou trois phrases sur la méthode et les résultats.>
+- **<Question 2 ?>**
+  <…>
+
+### People & partners
+
+- <Nom>, <institution>
+- <Nom>, <institution>
+
+::: {.partner-logos}
+![](../../images/logos/<logo>.png){fig-alt="<Nom>"}
+:::
+
+### Key documents
+
+- [<Titre de l'article>](https://doi.org/<...>), *<Revue>* <année>
+
+## News and outreach
+
+::: {#listing}
+:::

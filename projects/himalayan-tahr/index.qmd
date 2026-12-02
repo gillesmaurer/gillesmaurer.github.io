@@ -1,0 +1,55 @@
+---
+title: "Himalayan tahr"
+description: "Human impacts on a mountain ungulate, main prey of the snow leopard."
+order: 7
+image: tahr.jpg
+categories: [Population dynamics & demography, Conservation genetics, India]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Himalayan tahr"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+**How do human activities shape the distribution, genetics and future of a Himalayan mountain ungulate?**
+
+### Context
+
+The Himalayan tahr is a wild goat of the high mountains, living in groups above the treeline.
+It is the main prey of the snow leopard.
+Grazing livestock, tourism and climate change put growing pressure on its habitat.
+This programme, with Amity University (India), aims to measure the impact of human activities on the species, with a focus on its genetic continuity and population dynamics.
+
+![A Himalayan tahr.](tahr-animal.jpg){width="40%" fig-align="center" fig-alt="A Himalayan tahr with a thick brown coat grazing on a slope"}
+
+### Questions & approach
+
+- **What drives habitat use?**
+  In Govind Pashu Vihar National Park (Western Himalaya), we surveyed the presence of tahr and the habitat around it.
+  Occupancy models identify the environmental and human factors that drive where tahr live, while accounting for imperfect detection.
+  → See also [Improving estimates of elusive species](../elusive-species-estimates/index.qmd)
+  → [Gupta, Maurer, Singh & Singh 2026, *Diversity* 18(9): 547](https://doi.org/10.3390/d18090547)
+- **Are populations connected?**
+  In 2024, we set up a sampling protocol: faecal pellets are collected for genotyping and for modelling distribution.
+  We are developing a set of microsatellite markers for the tahr, to identify individuals and describe genetic diversity and structure from pellets.
+  DNA from pellets will show whether populations exposed to human activities remain genetically connected.
+  → See also [Conservation genetics](../../research.qmd#genetics)
+  The study will be extended to several reserves.
+
+  ![Faecal pellets of Himalayan tahr, collected for DNA analysis.](pellets.jpg){width="30%" fig-align="center" fig-alt="A pile of dark faecal pellets on the ground among leaves"}
+
+- **What future under climate change?**
+  Next, we will model the current and future distribution of four mountain ungulates (Caprinae) of the Himalaya under climate change.
+
+### People & partners
+
+- **Dr Sujeet Singh**, Amity University, India. A memorandum of collaboration was signed in 2025.
+- **Jayant Gupta**, PhD student, Amity University (co-supervised).
+
+## News and outreach
+
+::: {#listing}
+:::

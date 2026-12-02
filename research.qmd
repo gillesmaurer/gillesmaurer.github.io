@@ -1,0 +1,181 @@
+---
+title: "Research"
+body-classes: research-page
+toc: true
+toc-title: "On this page"
+toc-location: right
+toc-depth: 3
+toc-expand: true
+listing:
+  - id: axis-demography
+    contents: "projects/*/index.qmd"
+    include:
+      categories: "Population dynamics & demography"
+    sort: "order"
+    type: grid
+    grid-columns: 5
+    fields: [image, title]
+    image-placeholder: images/placeholder.jpg
+  - id: axis-genetics
+    contents: "projects/*/index.qmd"
+    include:
+      categories: "Conservation genetics"
+    sort: "order"
+    type: grid
+    grid-columns: 5
+    fields: [image, title]
+    image-placeholder: images/placeholder.jpg
+  - id: axis-hwi
+    contents: "projects/*/index.qmd"
+    include:
+      categories: "Human–wildlife interactions"
+    sort: "order"
+    type: grid
+    grid-columns: 5
+    fields: [image, title]
+    image-placeholder: images/placeholder.jpg
+  - id: axis-health
+    contents: "projects/*/index.qmd"
+    include:
+      categories: "Animal health"
+    sort: "order"
+    type: grid
+    grid-columns: 5
+    fields: [image, title]
+    image-placeholder: images/placeholder.jpg
+---
+
+My research aims to understand and predict the dynamics of wildlife populations in relation to human activities.
+It lies at the interface between ecology and the social sciences.
+It is often applied to conservation and management.
+
+## Population dynamics & demography {#demography}
+
+**Understanding the drivers of change in animal populations, from individual life histories to population size.**
+
+Animal populations are under high pressure from global change and human activities.
+I study how human and environmental factors affect survival and reproduction.
+I also study how these changes drive the dynamics of wild populations in space and time.
+
+### Vital rates and evolutionary demography
+
+*Which environmental, human and individual factors shape survival and reproduction over a lifetime?*
+
+Long-lived species are hard to study: their response to change unfolds over decades.
+I mainly work on semi-captive Asian elephants, which share habitat and mate with wild elephants, and have been monitored over the long term.
+In Myanmar, with the [University of Turku](https://elephant-project.science/), I study life-history traits across seven decades, for example how the stress of capture affects the fitness of descendants over several generations.
+In Laos, I showed how economics and interactions with wild populations drive the fertility of captive elephants ([*Scientific Reports*, 2017](https://doi.org/10.1038/s41598-017-13907-x)).
+I am also interested in methods, such as how we measure longevity across species ([*The Biodemography of Ageing and Longevity*, 2024](https://doi.org/10.1017/9781009007245.004)).
+→ [Evolutionary demographics](projects/evolutionary-demographics/index.qmd)
+
+### Population status for conservation
+
+*How many animals are there, where do they live, and how are they affected by human activities?*
+
+Population estimates are most often missing for elusive species living at low density in dense habitats.
+With field partners, I estimate their size and distribution: DNA from dung and capture–recapture models for elephants in Nakay, occupancy models for elephants and for the Himalayan tahr (*Diversity*, 2026).
+These studies serve conservation directly.
+They also improve methods, for example by accounting for sampling bias or for animals moving in groups.
+→ [Nakay National Park](projects/nakay/index.qmd) · [Improving estimates of elusive species](projects/elusive-species-estimates/index.qmd) · [Himalayan tahr](projects/himalayan-tahr/index.qmd)
+
+### Social structure
+
+*What shapes relationships within and between groups of forest elephants?*
+
+The Asian elephant is a social species that lives mainly in dense forest, where direct observation is difficult.
+With camera traps, drones, individual recognition and simulations, I compare the social organisation of Asian and African forest elephants.
+The aim is to understand how sociality shapes population dynamics under similar constraints.
+→ [Elephant sociality](projects/elephant-sociality/index.qmd)
+
+### Related projects {.unlisted}
+
+::: {#axis-demography}
+:::
+
+## Conservation genetics {#genetics}
+
+**Using DNA to identify individuals, count populations and trace their connections.**
+
+Genetics is a powerful tool for conservation.
+It reveals what we cannot see in the field: who is related to whom, how many animals there are, and where they come from.
+
+### Captive and wild gene pools
+
+In Asia, elephants have been captured from the wild for centuries.
+Captive and wild elephants still share the same gene pool.
+I compare their genetic diversity and structure, to assess whether the captive pool could serve as a genetic reservoir for the conservation of the species ([*Conservation Genetics*, 2024](https://doi.org/10.1007/s10592-024-01617-7)).
+→ [Elephant genetics](projects/elephant-genetics/index.qmd)
+
+### SNP markers for conservation
+
+We develop panels of SNP markers for the Asian elephant.
+With Alex Ball at the Royal Zoological Society of Scotland (RZSS), we identify wild elephants from dung samples in Nakay and Cambodia.
+With Diergaarde Blijdorp – Rotterdam Zoo, the Wildlife Institute of India and Wageningen University, we develop shared markers across the species' range, for population genetics, landscape connectivity and forensic work against illegal trade.
+→ [Elephant genetics](projects/elephant-genetics/index.qmd) · [Nakay National Park](projects/nakay/index.qmd)
+
+### Beyond elephants
+
+In the Himalayas, we develop microsatellite markers for the tahr, and use DNA from faecal pellets to study the genetic continuity of populations exposed to human activities.
+→ [Himalayan tahr](projects/himalayan-tahr/index.qmd)
+
+### Related projects {.unlisted}
+
+::: {#axis-genetics}
+:::
+
+## Human–wildlife interactions {#hwi}
+
+**How people perceive wild species, and how living with them shapes these perceptions.**
+
+Conservation is about people.
+I study how human communities perceive wild species, and how their interactions with animals shape these perceptions.
+This work brings together ethnology, the social sciences and ecology.
+
+### Elephants and mahouts in Laos
+
+In Laos, wild elephants, captive elephants and people form one social-ecological system.
+Global forces and cultural change are putting this system under pressure.
+As handling practices change, mahouts also change the way they see wild elephants ([*People and Nature*, 2021](https://doi.org/10.1002/pan3.10247); [*Human Ecology*, 2026](https://www.researchgate.net/publication/416595735_How_Changes_in_Elephant-Handling_Practices_Shape_Human_Perceptions_of_Their_Wild_Conspecifics)).
+→ [Perception of conflicting species](projects/perception-conflicting-species/index.qmd)
+
+### Emblematic but conflicting species
+
+The Asian elephant is loved and feared at the same time.
+Its portrayal in the international press reflects this ambivalence ([*Biological Conservation*, 2024](https://doi.org/10.1016/j.biocon.2023.110391)).
+→ [Perception of conflicting species](projects/perception-conflicting-species/index.qmd)
+
+### Small carnivores in the city
+
+Around Montpellier, foxes, otters and polecats share space with people.
+With ecologists and social scientists, we study how land use, urbanisation and conservation shape these relationships.
+→ [Small carnivores](projects/small-carnivores/index.qmd)
+
+### Related projects {.unlisted}
+
+::: {#axis-hwi}
+:::
+
+## Animal health {#health}
+
+**Improving the health and welfare of elephants living with people.**
+
+Laos and Cambodia still keep hundreds of domestic elephants.
+Their health matters for their welfare, and for the conservation of the species as a whole.
+
+### A mobile veterinary unit
+
+The Elephant Ambulance brings veterinary care to domestic elephants in Laos and Cambodia.
+Each elephant is recorded in a smartphone app, which also supports the national census and the fight against trafficking.
+A national study on the health of domestic elephants, and the social factors that shape it, is under way.
+→ [Elephant App](projects/elephant-app/index.qmd) · [Elephant Ambulance](projects/elephant-ambulance/index.qmd)
+
+### Veterinary and zoo research
+
+I also contribute statistical analyses to studies led by veterinarians and zoo researchers.
+For example, we showed that the elephant endotheliotropic herpesvirus (EEHV), a major cause of death in young elephants, is present in elephants of European zoos and of an Asian range country ([*Viruses*, 2021](https://www.researchgate.net/publication/349239077_Elephant_Endotheliotropic_Herpesvirus_Is_Omnipresent_in_Elephants_in_European_Zoos_and_an_Asian_Elephant_Range_Country)).
+→ [Veterinary and animal health studies](projects/other-animal-health/index.qmd)
+
+### Related projects {.unlisted}
+
+::: {#axis-health}
+:::

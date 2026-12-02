@@ -1,0 +1,16 @@
+---
+title: "Video: with the elephants of Myanmar and their mahouts"
+date: 2019-09-24
+categories: [Outreach, Video, Evolutionary demographics, Elephant App, Elephant Ambulance, Perception of conflicting species]
+image: video.jpg
+description: "Beauval Nature brings ultrasound scanners and a mobile app to help monitor Asian elephants in Myanmar."
+---
+
+![Ultrasound examination of an elephant, Myanmar, 2019.](ultrasound.jpg){width="60%" fig-align="center" fig-alt="Gilles Maurer and a mahout look at an ultrasound screen next to an elephant"}
+
+Gilles Maurer and the Beauval Nature team travel to Myanmar to meet Asian elephants and the people who care for them every day.
+They bring ultrasound scanners and a mobile app to make monitoring easier and to support the conservation of the species.
+
+[▶ Watch the video on YouTube](https://www.youtube.com/watch?v=uT_Z-tOCZcQ){.btn .btn-primary}
+
+{{< video https://www.youtube.com/watch?v=uT_Z-tOCZcQ >}}

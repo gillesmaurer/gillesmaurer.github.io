@@ -1,0 +1,17 @@
+---
+title: "<Titre>"
+date: <AAAA-MM-JJ>
+categories: [Outreach, <Video | Report | Press | Book>, <Titre exact du projet lié>]
+image: <photo.jpg>
+description: "<Une phrase : de quoi il s'agit, pour qui.>"
+---
+
+![](<photo.jpg>){width="40%" fig-align="center" fig-alt="<Description de la photo>"}
+
+<Deux ou trois phrases de présentation.>
+
+[<▶ Voir la vidéo | Lire le rapport (PDF) | Lire l'article>](<lien ou fichier.pdf>){.btn .btn-primary}
+
+<Pour une vidéo YouTube intégrée : {{< video https://youtu.be/... >}}>
+
+→ [<Nom du projet>](../../projects/<dossier-du-projet>/index.qmd)

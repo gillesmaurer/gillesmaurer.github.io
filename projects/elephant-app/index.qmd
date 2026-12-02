@@ -1,0 +1,42 @@
+---
+title: "Elephant App"
+description: "A smartphone app to record domestic elephants, their health and their history."
+order: 10
+image: app.jpg
+categories: [Animal health, Laos, Cambodia]
+listing:
+  contents: "../../posts/*/index.qmd"
+  include:
+    categories: "Elephant App"
+  sort: "date desc"
+  type: default
+  fields: [image, date, title, description]
+  image-placeholder: ../../images/placeholder.jpg
+---
+
+Domestic elephants in Laos and Cambodia are owned by families and companies, and often move between provinces.
+Keeping track of each animal is essential for its care, for the national census and for the fight against trafficking.
+
+The Elephant App records each domestic elephant with its identity, photos, owner and location.
+Veterinarians add every examination and treatment to the elephant's health history.
+The data feed the national registers of domestic elephants, managed with the livestock departments.
+
+::: {layout-ncol=2}
+![Home screen of the app.](app-home.jpg){fig-alt="Smartphone showing the home screen of the Elephant App, with Elephants and Camps"}
+
+![An elephant's record (personal data blurred).](app-record.jpg){fig-alt="Smartphone showing an elephant record with main info and identity sections"}
+:::
+
+The app is operational in Laos and was introduced in Cambodia in 2025.
+It is used by the [Elephant Ambulance](../elephant-ambulance/index.qmd) teams in the field.
+
+**Partners:** Idsara Wild, Department of Livestock (Laos, Cambodia).
+
+::: {.partner-logos}
+![](../../images/logos/animal-doctors.png){fig-alt="Animal Doctors International"}
+:::
+
+## News and outreach
+
+::: {#listing}
+:::

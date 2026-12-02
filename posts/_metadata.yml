@@ -1,0 +1,4 @@
+title-block-banner: false
+date-format: "D MMMM YYYY"
+filters:
+  - news-nav.lua

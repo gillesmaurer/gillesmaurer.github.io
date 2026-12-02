@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - images/*
+
+website:
+  title: "Gilles Maurer"
+  site-url: https://gillesmaurer.github.io
+  navbar:
+    collapse: false
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: projects/index.qmd
+        text: Projects
+      - href: news.qmd
+        text: News
+      - href: outreach.qmd
+        text: Outreach
+      - href: publications.qmd
+        text: Publications
+      - href: contact.qmd
+        text: Contact
+  page-navigation: true
+  sidebar:
+    - id: projects
+      title: "Projects"
+      style: docked
+      contents:
+        - text: "All projects"
+          href: projects/index.qmd
+        - auto: "projects/*/index.qmd"
+  page-footer:
+    left: "© Gilles Maurer · Beauval Nature – CEFE (CNRS)"
+    right:
+      - text: ORCID
+        href: https://orcid.org/0000-0003-1057-5994
+      - text: ResearchGate
+        href: https://www.researchgate.net/profile/Gilles-Maurer
+      - text: GitHub
+        href: https://github.com/gillesmaurer
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
