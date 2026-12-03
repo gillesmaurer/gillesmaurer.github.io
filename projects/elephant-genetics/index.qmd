@@ -27,13 +27,12 @@ We develop genetic tools for the conservation of the Asian elephant.
   Microsatellites are hard to compare between laboratories.
   With RZSS WildGenes, we developed a new panel of 30 SNP markers that identifies individual elephants and their sex from dung.
   It allowed the first reliable population estimate in [Nakay](../nakay/index.qmd), and can be reused in future surveys and other countries.
-  With Diergaarde Blijdorp – Rotterdam Zoo, the Wildlife Institute of India and Wageningen University, we also develop shared markers across the whole range of the species, to study population genetics and landscape connectivity.
+  With Diergaarde Blijdorp – Rotterdam Zoo, the Wildlife Institute of India and Wageningen University, we are developing shared markers across the whole range of the species, to study population genetics and landscape connectivity.
   → [Nakai partner briefing, 2026 (PDF)](../../posts/2026-11-01-nakai-elephant-report/nakai-elephant-study-2026.pdf) · Ball et al., *in preparation*
 - **Phylogeography.**
   Mitochondrial DNA tells the maternal history of populations.
   Using the same samples from Laos and Myanmar, we describe mitochondrial haplotypes and their distribution.
   This complements earlier work on the deep lineages of the Asian elephant, in a region where one of these lineages is common.
-  → Article *in preparation*
 
 **Partners:** Wildlife Institute of India, RZSS, IRD, Wageningen University, Anoulak, Rotterdam Zoo.
 

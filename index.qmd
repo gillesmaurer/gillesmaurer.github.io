@@ -30,7 +30,7 @@ editor:
 I am a researcher at [Beauval Nature](https://www.beauvalnature.org/){target="_blank"} and a member of the [HAIR team (Human–Animal Interactions)](https://www.cefe.cnrs.fr/en/research-dpt/biodiversity-and-conservation/biostatistics-and-population-biology){target="_blank"} at the [Centre for Functional and Evolutionary Ecology (CEFE)](https://www.cefe.cnrs.fr){target="_blank"}, CNRS, Montpellier, France.
 
 I study interactions between humans and animals.
-My approach is interdisciplinary, combining the social sciences, anthropology and population dynamics.
+My approach is interdisciplinary, combining the social sciences, ethnology and population dynamics.
 I try to understand how human practices and changing social-ecological systems affect the dynamics of animal populations.
 I also study how living with animals, and local knowledge, shape the way people perceive species and their conservation.
 

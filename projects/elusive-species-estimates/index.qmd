@@ -21,7 +21,7 @@ listing:
 Elusive species that live at low density in closed habitats cannot be counted directly or photographed reliably.
 These are precisely the species for which population estimates are most often missing.
 Conservation managers still need robust numbers, and trends over time, to act.
-We develop field protocols and statistical models that make these estimates more reliable and easier to repeat.
+We develop field protocols and statistical models that make these estimates more reliable and easier to repeat. The development of these methods aim at enabling national stakeholders to run  population dynamics and conservation studies by their own.
 
 ![Jim Corbett National Park, India](hidden-elephant.jpg){width="25%" fig-align="center" fig-alt="An Asian elephant partly hidden behind trees and leaves"}
 
@@ -49,7 +49,13 @@ We develop field protocols and statistical models that make these estimates more
 - **Cheaper tools for the long term.**
   DNA analyses are robust, but costly.
   We test camera traps with AI identification of individuals, and drone surveys, as low-cost methods that local teams can run themselves.
-
+- **Capacity building of stakeholders**
+  We develop and transfer 3 accessible tools: a standardised drone survey protocol operated by park staff; 
+  AI-assisted individual identification from camera-trap imagery; a user-friendly web application allowing non-specialists to derive population
+  estimates and trends from their own data. 
+  We organize field workshops and university seminars to train park rangers, teachers and students from the National University of Laos to monitor and
+  estimate population trends.
+  
 ### Key documents
 
 - [Nakai partner briefing, 2026 (PDF)](../../posts/2026-11-01-nakai-elephant-report/nakai-elephant-study-2026.pdf)

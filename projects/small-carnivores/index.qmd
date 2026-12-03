@@ -27,7 +27,7 @@ NACHOS brings together ecology and the social sciences to study the two-way rela
 It focuses on three species: the red fox, the Eurasian otter and the European polecat.
 It looks at the socio-ecological effects of land use, urbanisation and conservation.
 
-![The fox, in an engraving for La Fontaine's *Fables* (Bernardin-Béchet, 1874), illustrated by J. Désandré and W.-H. Freeman. Public domain, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:La_Fontaine_-_Fables,_Bernardin-Bechet,_1874_p0121.png).](fox-fable.jpg){width="45%" fig-align="center" fig-alt="19th-century engraving of a fox looking up at grapes in a garden"}
+![Red fox by Alycia Frochot](Frochot_renard.jpg){width="45%" fig-align="center" fig-alt="Red fox, copyright Alicya Frochot"}
 
 ### Approach
 

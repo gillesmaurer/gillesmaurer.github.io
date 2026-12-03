@@ -45,7 +45,6 @@ It can reveal convergent or divergent adaptations to forest life, and help monit
 - **AI-based individual recognition.**
   Camera traps record herds at gathering sites such as salt licks and forest clearings.
   The videos train a deep-learning algorithm to recognise individuals from body shape, ears, tusks and skin marks.
-  The tool will also be applied to archives from past and ongoing monitoring, through a user-friendly interface.
 - **Dynamic social networks.**
   Proximity, cooperative and antagonistic interactions are used to rebuild social networks, accounting for individuals that are absent or not visible.
 - **Social groups in population models.**

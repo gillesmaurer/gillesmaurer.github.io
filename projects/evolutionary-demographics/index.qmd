@@ -1,5 +1,5 @@
 ---
-title: "Evolutionary demographics"
+title: "Evolutionary demography"
 description: "Vital rates and evolutionary demography of semi-captive elephants in Myanmar and Laos."
 order: 5
 image: captive.jpg

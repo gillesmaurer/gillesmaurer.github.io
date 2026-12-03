@@ -68,22 +68,22 @@ In Laos, I showed how economics and interactions with wild populations drive the
 I am also interested in methods, such as how we measure longevity across species ([*The Biodemography of Ageing and Longevity*, 2024](https://doi.org/10.1017/9781009007245.004)).
 → [Evolutionary demographics](projects/evolutionary-demographics/index.qmd)
 
-### Population status for conservation
+### Studying population abundance and presence
 
 *How many animals are there, where do they live, and how are they affected by human activities?*
 
 Population estimates are most often missing for elusive species living at low density in dense habitats.
-With field partners, I estimate their size and distribution: DNA from dung and capture–recapture models for elephants in Nakay, occupancy models for elephants and for the Himalayan tahr (*Diversity*, 2026).
+With field partners, I estimate their size and distribution: DNA from dung and capture–recapture models for elephants in Nakay (Laos), occupancy models for elephants and for the Himalayan tahr (*Diversity*, 2026).
 These studies serve conservation directly.
 They also improve methods, for example by accounting for sampling bias or for animals moving in groups.
 → [Nakay National Park](projects/nakay/index.qmd) · [Improving estimates of elusive species](projects/elusive-species-estimates/index.qmd) · [Himalayan tahr](projects/himalayan-tahr/index.qmd)
 
 ### Social structure
 
-*What shapes relationships within and between groups of forest elephants?*
+*What shapes relationships within and between groups of elephants living in dense forest?*
 
 The Asian elephant is a social species that lives mainly in dense forest, where direct observation is difficult.
-With camera traps, drones, individual recognition and simulations, I compare the social organisation of Asian and African forest elephants.
+With camera traps, drones, AI-assisted individual recognition and simulations, we compare the social organisation of Asian and African forest elephants.
 The aim is to understand how sociality shapes population dynamics under similar constraints.
 → [Elephant sociality](projects/elephant-sociality/index.qmd)
 
@@ -97,7 +97,7 @@ The aim is to understand how sociality shapes population dynamics under similar 
 **Using DNA to identify individuals, count populations and trace their connections.**
 
 Genetics is a powerful tool for conservation.
-It reveals what we cannot see in the field: who is related to whom, how many animals there are, and where they come from.
+It can help reveal what we cannot see in the field: who is related to whom, how many animals there are, and where they come from.
 
 ### Captive and wild gene pools
 
@@ -110,7 +110,7 @@ I compare their genetic diversity and structure, to assess whether the captive p
 
 We develop panels of SNP markers for the Asian elephant.
 With Alex Ball at the Royal Zoological Society of Scotland (RZSS), we identify wild elephants from dung samples in Nakay and Cambodia.
-With Diergaarde Blijdorp – Rotterdam Zoo, the Wildlife Institute of India and Wageningen University, we develop shared markers across the species' range, for population genetics, landscape connectivity and forensic work against illegal trade.
+With Diergaarde Blijdorp – Rotterdam Zoo, the Wildlife Institute of India and Wageningen University, we are developing shared markers across the species' range, for population genetics, landscape connectivity and forensic work against illegal trade.
 → [Elephant genetics](projects/elephant-genetics/index.qmd) · [Nakay National Park](projects/nakay/index.qmd)
 
 ### Beyond elephants
@@ -135,7 +135,7 @@ This work brings together ethnology, the social sciences and ecology.
 
 In Laos, wild elephants, captive elephants and people form one social-ecological system.
 Global forces and cultural change are putting this system under pressure.
-As handling practices change, mahouts also change the way they see wild elephants ([*People and Nature*, 2021](https://doi.org/10.1002/pan3.10247); [*Human Ecology*, 2026](https://www.researchgate.net/publication/416595735_How_Changes_in_Elephant-Handling_Practices_Shape_Human_Perceptions_of_Their_Wild_Conspecifics)).
+As handling practices change, mahouts also change the way they see wild elephants ( [*Human Ecology*, 2026](https://www.researchgate.net/publication/416595735_How_Changes_in_Elephant-Handling_Practices_Shape_Human_Perceptions_of_Their_Wild_Conspecifics); [*People and Nature*, 2021](https://doi.org/10.1002/pan3.10247)).
 → [Perception of conflicting species](projects/perception-conflicting-species/index.qmd)
 
 ### Emblematic but conflicting species
@@ -159,7 +159,7 @@ With ecologists and social scientists, we study how land use, urbanisation and c
 
 **Improving the health and welfare of elephants living with people.**
 
-Laos and Cambodia still keep hundreds of domestic elephants.
+Laos, Cambodia and Myanmar still keep hundreds of domestic elephants.
 Their health matters for their welfare, and for the conservation of the species as a whole.
 
 ### A mobile veterinary unit
@@ -171,7 +171,7 @@ A national study on the health of domestic elephants, and the social factors tha
 
 ### Veterinary and zoo research
 
-I also contribute statistical analyses to studies led by veterinarians and zoo researchers.
+I contribute to studies led by veterinarians and zoo researchers.
 For example, we showed that the elephant endotheliotropic herpesvirus (EEHV), a major cause of death in young elephants, is present in elephants of European zoos and of an Asian range country ([*Viruses*, 2021](https://www.researchgate.net/publication/349239077_Elephant_Endotheliotropic_Herpesvirus_Is_Omnipresent_in_Elephants_in_European_Zoos_and_an_Asian_Elephant_Range_Country)).
 → [Veterinary and animal health studies](projects/other-animal-health/index.qmd)
 
