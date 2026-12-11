@@ -1,0 +1,15 @@
+---
+title: "Himalayan tahr habitat use study is published"
+date: 2026-10-28
+categories: [News, Himalayan tahr]
+image: tahr.jpg
+description: "Post from Beauval Nature website, at the occasion of the publication of our paper on the Tahr occupancy."
+---
+
+![](tahr.jpg){width="40%" fig-align="center" fig-alt="A Himalayan tahr"}
+
+Jayant Gupta, PhD student, at Amity University published his first paper on the Hymalayan Tahr
+
+Read the article [Gupta, Maurer, Singh & Singh 2026, *Diversity* 18(9): 547](https://doi.org/10.3390/d18090547)
+
+→ See also the post from Beauval Nature website (French language), at the occasion of the publication of our paper on the Tahr occupancy [here](https://www.beauvalnature.org/nos-actualites/a-la-decouverte-du-tahr-de-l-himalaya)
